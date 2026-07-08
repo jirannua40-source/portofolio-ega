@@ -1,0 +1,235 @@
+/* ==========================================
+   1. RESET & BASE STYLE (Pengaturan Dasar)
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f172a; /* Warna background gelap elegan */
+    color: #f8fafc; /* Warna teks terang */
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.highlight {
+    color: #38bdf8; /* Warna aksen biru muda */
+}
+
+/* ==========================================
+   2. NAVBAR (Navigasi Atas)
+   ========================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: rgba(15, 23, 42, 0.9);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(10px); /* Efek blur kaca */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* ==========================================
+   3. HERO SECTION (Profil Utama)
+   ========================================== */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; /* Membuat foto jadi bulat */
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+}
+
+/* ==========================================
+   4. GALLERY SECTION (Susunan Grid Foto)
+   ========================================== */
+.projects-section {
+    padding: 80px 8%;
+    background-color: #0b0f19;
+}
+
+.projects-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #1e293b;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.project-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover; /* Foto otomatis terpotong rapi */
+}
+
+.project-card h3 {
+    padding: 20px 20px 10px 20px;
+    font-size: 1.3rem;
+}
+
+.project-card p {
+    padding: 0 20px 20px 20px;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   5. CONTACT SECTION (Tombol Media Sosial)
+   ========================================== */
+.contact-section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    padding: 12px 30px;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
+}
+
+/* ==========================================
+   6. RESPONSIVE DESIGN (Biar Pas di HP)
+   ========================================== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+    .nav-links {
+        display: none; /* Sembunyikan menu atas di HP agar minimalis */
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
+.hero-text {
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.hero-text p {
+    margin-bottom: 15px;
+}
